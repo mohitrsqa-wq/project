@@ -1,0 +1,31 @@
+{
+  "name": "saucedemo-playwright-framework",
+  "version": "1.0.0",
+  "description": "Modern Playwright test automation framework for SauceDemo using ES Modules",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:e2e": "playwright test --grep @e2e",
+    "report": "playwright show-report",
+    "report:allure": "allure generate allure-results --clean && allure open",
+    "install:browsers": "playwright install --with-deps",
+    "test:ci": "playwright test --reporter=line,allure-playwright"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "allure-playwright": "^2.15.1",
+    "dotenv": "^16.3.1",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "allure-commandline": "^2.24.1"
+  },
+  "keywords": ["playwright", "automation", "testing", "saucedemo", "esm"],
+  "author": "Test Automation Team",
+  "license": "MIT"
+}
